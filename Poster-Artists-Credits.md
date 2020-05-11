@@ -1,5 +1,7 @@
 # Poster Artists Credits
 
+TODO: properly add names and links professional like
+
 * PC-Engine - 
 * PC-Engine CD - 
 * Super Nintendo - https://joaquinzamora.artstation.com/projects/1nbqR2
