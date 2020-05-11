@@ -1,4 +1,4 @@
-# Welcome to the es-theme-notsoepicnoir wiki!
+# Welcome to the Not so Epic Noir wiki!
 
 
 ***
