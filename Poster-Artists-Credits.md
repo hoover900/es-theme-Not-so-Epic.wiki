@@ -1,4 +1,4 @@
-# ## Poster Artists Credits
+# Poster Artists Credits
 
 * PC-Engine - 
 * PC-Engine CD - 
