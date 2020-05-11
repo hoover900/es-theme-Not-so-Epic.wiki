@@ -12,4 +12,4 @@
 * Playstation - https://www.artstation.com/artwork/xWAYY
 * Sega CD - https://www.deviantart.com/ellavega/art/Sonic-CD-Contest-Winner-When-You-Use-Your-Mind-274099577
 * Nintendo - https://www.artstation.com/artwork/3E9Vg
-* Gameboy Advanceg - https://www.artstation.com/artwork/EVZkJ0
+* Gameboy Advance - https://www.artstation.com/artwork/EVZkJ0
