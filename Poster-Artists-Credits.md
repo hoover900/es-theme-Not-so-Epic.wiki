@@ -10,3 +10,4 @@ TODO: properly add names and links professional like
 * Sega CD - https://www.deviantart.com/ellavega/art/Sonic-CD-Contest-Winner-When-You-Use-Your-Mind-274099577
 * Nintendo - https://www.artstation.com/artwork/3E9Vg
 * Gameboy Advance - https://www.artstation.com/artwork/EVZkJ0
+* Sega 32X - https://www.artstation.com/artwork/YaQzxK
