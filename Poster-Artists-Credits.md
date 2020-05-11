@@ -1,6 +1,4 @@
-# Welcome to the Not so Epic Noir wiki!
-
-## Poster Artists Credits
+# ## Poster Artists Credits
 
 * PC-Engine - 
 * PC-Engine CD - 
