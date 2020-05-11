@@ -11,4 +11,4 @@ TODO: properly add names and links professional like
 * Nintendo - https://www.artstation.com/artwork/3E9Vg
 * Gameboy Advance - https://www.artstation.com/artwork/EVZkJ0
 * Sega 32X - https://www.artstation.com/artwork/YaQzxK
-* Sega Master System - https://www.pixiv.net/en/artworks/68518628
+* Sega Master System - [Isekenu](https://www.pixiv.net/en/artworks/68518628)
