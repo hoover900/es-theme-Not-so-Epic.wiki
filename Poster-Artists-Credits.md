@@ -12,3 +12,4 @@ TODO: properly add names and links professional like
 * Gameboy Advance - https://www.artstation.com/artwork/EVZkJ0
 * Sega 32X - https://www.artstation.com/artwork/YaQzxK
 * Sega Master System - [Isekenu](https://www.pixiv.net/en/artworks/68518628)
+* Neo Geo Pocket Color - https://wishmantoys.artstation.com/projects/4boRLl
